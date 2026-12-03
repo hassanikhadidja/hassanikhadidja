@@ -1,15 +1,20 @@
 <p align="center">
-  <img src="public/berry/mascot.png" width="200" alt="Berry, a pixel strawberry in glasses, holding a code tag">
+  <img src="readme-pics/logo.png" alt="Berry Studio wordmark" width="280">
 </p>
 
 <p align="center">
-  <img src="brand/logo/r7/final/renders/bs-horizontal-color.png" width="320" alt="BS berry studio">
+  <img src="readme-pics/mascot.png" alt="Berry, a pixel strawberry in glasses, holding a code mark" width="220">
+</p>
+
+<h1 align="center">Websites with a bit of flavor.</h1>
+
+<p align="center">
+  The studio site for Berry. A strawberry runs the front door.<br>
+  Behind it: stores, invitations, a nutrition site, and a portfolio that scrolls before you click.
 </p>
 
 <p align="center">
-  <strong>Websites with a bit of flavor.</strong><br>
-  Stores, invitations, and brand sites for people who are tired of looking like a template.<br><br>
-  <a href="https://dev.berrystudio.shop">Taste the live site</a>
+  <a href="https://dev.berrystudio.shop"><strong>Taste it live</strong></a>
   &nbsp;·&nbsp;
   <a href="mailto:contact@berrystudio.shop">contact@berrystudio.shop</a>
 </p>
@@ -18,70 +23,91 @@
 
 ## The counter
 
-Four plates, straight from the studio. Scroll the real site and these same pictures slide before you ever open a project.
+Four plates, straight from the project cards. The files in `readme-pics` are copies of the sources in `public/berry`, plus the logo.
 
 <p align="center">
-  <img src="public/berry/badee-devices.jpg" width="420" alt="Badee Beauty, a beauty store on a phone and a tablet">
-  &nbsp;
-  <img src="public/berry/wellnest-devices.jpg" width="420" alt="WELLNEST, a family nutrition site on a phone and a tablet">
+  <img src="readme-pics/badee-devices.jpg" alt="Badee Beauty on a phone and a tablet" width="48%">
+  <img src="readme-pics/badee-desktop.jpg" alt="Badee Beauty desktop storefront" width="48%">
 </p>
+
+<p align="center"><strong>Badee Beauty</strong> · a live beauty store, catalog to cart</p>
 
 <p align="center">
-  <img src="public/berry/wedding-scroll-1.jpg" width="420" alt="All-occasion invitations on two phones">
-  &nbsp;
-  <img src="public/berry/portfolio-desktop.jpg" width="420" alt="A custom portfolio on a desktop screen">
+  <img src="readme-pics/wellnest-devices.jpg" alt="WELLNEST on a phone and a tablet" width="48%">
+  <img src="readme-pics/wellnest-desktop.jpg" alt="WELLNEST desktop homepage" width="48%">
 </p>
 
-| Plate | What it is |
-| --- | --- |
-| **Badee Beauty** | A live beauty store. Catalog, cart, favorites. |
-| **WELLNEST** | Family nutrition in Algiers. Questionnaire on the phone, homepage on the tablet. |
-| **All-Occasion Invitations** | An invitation you send as a link. The clip on the site plays on a loop. |
-| **Portfolio** | A bilingual portfolio with a project inquiry form. |
+<p align="center"><strong>WELLNEST</strong> · family nutrition, questionnaire included</p>
 
-The hero stays night-black, because the strawberry looks better that way. The rest of the site opens in daylight. Dark mode is a switch, and the browser remembers it.
+<p align="center">
+  <img src="readme-pics/portfolio-devices.jpg" alt="Portfolio on a phone and a tablet, with an inquiry form" width="48%">
+  <img src="readme-pics/portfolio-desktop.jpg" alt="Portfolio homepage on a desktop" width="48%">
+</p>
+
+<p align="center"><strong>Portfolio</strong> · English and French, with a project inquiry form</p>
+
+<p align="center">
+  <img src="readme-pics/invitations.jpg" alt="All-occasion invitations on two phones" width="48%">
+  <img src="readme-pics/invitations-rsvp.jpg" alt="Invitation guest list in Sheets and an admin dashboard" width="48%">
+</p>
+
+<p align="center"><strong>All-Occasion Invitations</strong> · the clip loops, then the guest list</p>
 
 ---
 
-## In the kitchen
+## How the kitchen is laid out
 
-Next.js 16, React 19, TypeScript, and Tailwind CSS 4. Mail goes out through Nodemailer. There is no database. The words live in `lib/site.ts`. The pictures and the invitation video live in `public/berry`.
+The site opens in **light mode**. Dark mode is a toggle, and the browser remembers it.
+
+Scroll a project card sideways and the pictures move. Tap one, or follow **View project**, and you go inside. A project with a video plays it on repeat, sound off, right after the first picture.
+
+| Craving | Where it lives |
+| --- | --- |
+| Words, prices, projects, reviews | `lib/site.ts` |
+| The homepage | `components/home.tsx` |
+| Cards you can scroll | `components/project-list.tsx` |
+| The inside of a project | `components/project-article.tsx` |
+| Berry, the hero | `components/hero.tsx` |
+| Header, footer, the theme toggle | `components/chrome.tsx` |
+| Red, night, and paper white | `app/globals.css` |
+| The real pictures and the video | `public/berry` |
+| The copies in this README | `readme-pics` |
+
+Hide a project with `hidden: true`. It leaves the list, the sitemap, and its page. The write-up stays in the file for later.
+
+When the public pages change, bump `contentUpdated` in `lib/site.ts`. The sitemap reads that date.
+
+## The pantry
+
+| | |
+| --- | --- |
+| Next.js 16 | the oven |
+| React 19 | the plates |
+| TypeScript | the recipe card |
+| Tailwind CSS 4 | the garnish |
+| Nodemailer | the waiter |
+| Barlow | the handwriting |
+
+No database. The menu is the code.
+
+## Fire it up
 
 ```bash
 npm install
 npm run dev
 ```
 
-Then open [http://localhost:3000](http://localhost:3000). If the port is busy, Next will hand you another one.
+Then open [http://localhost:3000](http://localhost:3000). If that seat is taken, Next will shout the port it used.
 
 ```bash
-npm run build && npm start
+npm run build
+npm start
+npm run lint
 ```
 
----
+## The mail slot
 
-## If you are here to change the menu
-
-| Craving | Drawer |
-| --- | --- |
-| A sentence, a price, a project, a review | `lib/site.ts` |
-| The order of the homepage | `components/home.tsx` |
-| Cards that scroll their pictures | `components/project-list.tsx` |
-| What a project page looks like | `components/project-article.tsx` |
-| The strawberry and the headline | `components/hero.tsx` |
-| The red, the white, the night | `app/globals.css` |
-
-Give a project `cover: true` and its first picture sits on the card. The rest of `shots` wait in a sideways scroll. A `video` plays muted, on repeat, right after that first picture.
-
-A project with `hidden: true` stays in the file and leaves the menu.
-
-When the public pages change, bump `contentUpdated` in `lib/site.ts`. The sitemap reads that date.
-
----
-
-## The bell on the counter
-
-The contact form only rings if these exist. Keep the values out of git.
+The contact form only sends when these exist. Keep the values out of git.
 
 ```bash
 SMTP_HOST=
@@ -91,4 +117,4 @@ SMTP_PASS=
 NOTIFY_EMAIL=
 ```
 
-It asks for a name, an email, a business, and a message. Then it writes to Berry.
+Port `465` is the default. The form wants a name, a real email, a business type, and a message.

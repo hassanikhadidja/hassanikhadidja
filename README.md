@@ -1,69 +1,87 @@
-# Berry Studio
+<p align="center">
+  <img src="public/berry/mascot.png" width="200" alt="Berry, a pixel strawberry in glasses, holding a code tag">
+</p>
 
-Websites with a bit of flavor.
+<p align="center">
+  <img src="brand/logo/r7/final/renders/bs-horizontal-color.png" width="320" alt="BS berry studio">
+</p>
 
-This is the studio site: a strawberry in glasses, a stack of real client work, and a contact form that actually sends mail. It opens in light mode. Dark mode is one toggle away, and that choice stays on the device.
+<p align="center">
+  <strong>Websites with a bit of flavor.</strong><br>
+  Stores, invitations, and brand sites for people who are tired of looking like a template.<br><br>
+  <a href="https://dev.berrystudio.shop">Taste the live site</a>
+  &nbsp;·&nbsp;
+  <a href="mailto:contact@berrystudio.shop">contact@berrystudio.shop</a>
+</p>
 
-Live: [dev.berrystudio.shop](https://dev.berrystudio.shop)
+---
 
-## What's on the plate
+## The counter
 
-- A homepage that leads with services, then selected work
-- Project cards you can scroll through before you open them
-- Project pages with pictures, and a looping clip when a project has one
-- About, reviews, a short stack, certifications, and an FAQ
-- A contact form that emails Berry Studio
+Four plates, straight from the studio. Scroll the real site and these same pictures slide before you ever open a project.
 
-Hidden projects stay in `lib/site.ts` with `hidden: true`. They drop off the list, the sitemap, and their pages.
+<p align="center">
+  <img src="public/berry/badee-devices.jpg" width="420" alt="Badee Beauty, a beauty store on a phone and a tablet">
+  &nbsp;
+  <img src="public/berry/wellnest-devices.jpg" width="420" alt="WELLNEST, a family nutrition site on a phone and a tablet">
+</p>
 
-## The recipe
+<p align="center">
+  <img src="public/berry/wedding-scroll-1.jpg" width="420" alt="All-occasion invitations on two phones">
+  &nbsp;
+  <img src="public/berry/portfolio-desktop.jpg" width="420" alt="A custom portfolio on a desktop screen">
+</p>
 
-| | |
+| Plate | What it is |
 | --- | --- |
-| Framework | Next.js 16 |
-| UI | React 19 |
-| Language | TypeScript |
-| Style | Tailwind CSS 4 |
-| Mail | Nodemailer over SMTP |
-| Type | Barlow |
+| **Badee Beauty** | A live beauty store. Catalog, cart, favorites. |
+| **WELLNEST** | Family nutrition in Algiers. Questionnaire on the phone, homepage on the tablet. |
+| **All-Occasion Invitations** | An invitation you send as a link. The clip on the site plays on a loop. |
+| **Portfolio** | A bilingual portfolio with a project inquiry form. |
 
-No database. Words, prices, and projects live in code. Pictures and video live in `public/berry`.
+The hero stays night-black, because the strawberry looks better that way. The rest of the site opens in daylight. Dark mode is a switch, and the browser remembers it.
 
-## Serve it
+---
+
+## In the kitchen
+
+Next.js 16, React 19, TypeScript, and Tailwind CSS 4. Mail goes out through Nodemailer. There is no database. The words live in `lib/site.ts`. The pictures and the invitation video live in `public/berry`.
 
 ```bash
 npm install
 npm run dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000). If that port is taken, Next prints the one it picked.
+Then open [http://localhost:3000](http://localhost:3000). If the port is busy, Next will hand you another one.
 
 ```bash
-npm run build
-npm start
-npm run lint
+npm run build && npm start
 ```
 
-## Where to stir
+---
 
-| You want to change… | Open |
+## If you are here to change the menu
+
+| Craving | Drawer |
 | --- | --- |
-| Copy, projects, prices, nav, reviews | `lib/site.ts` |
-| Homepage sections | `components/home.tsx` |
-| Project cards | `components/project-list.tsx` |
-| A project page | `components/project-article.tsx` |
-| The hero and the mascot | `components/hero.tsx` |
-| Header, footer, light and dark | `components/chrome.tsx` |
-| Colors | `app/globals.css` |
-| Pictures and video | `public/berry` |
+| A sentence, a price, a project, a review | `lib/site.ts` |
+| The order of the homepage | `components/home.tsx` |
+| Cards that scroll their pictures | `components/project-list.tsx` |
+| What a project page looks like | `components/project-article.tsx` |
+| The strawberry and the headline | `components/hero.tsx` |
+| The red, the white, the night | `app/globals.css` |
 
-A project picture shows on its card when `cover` is set. Extra shots scroll sideways on the card and on the project page. A `video` plays on a loop, muted, right after the first picture.
+Give a project `cover: true` and its first picture sits on the card. The rest of `shots` wait in a sideways scroll. A `video` plays muted, on repeat, right after that first picture.
 
-Set `contentUpdated` in `lib/site.ts` when the public pages change. The sitemap uses that date.
+A project with `hidden: true` stays in the file and leaves the menu.
 
-## The contact form
+When the public pages change, bump `contentUpdated` in `lib/site.ts`. The sitemap reads that date.
 
-Mail only leaves the building when these are set. Never commit the values.
+---
+
+## The bell on the counter
+
+The contact form only rings if these exist. Keep the values out of git.
 
 ```bash
 SMTP_HOST=
@@ -73,4 +91,4 @@ SMTP_PASS=
 NOTIFY_EMAIL=
 ```
 
-`SMTP_PORT` defaults to `465`. The form asks for a name, a real email, a business type, and a message.
+It asks for a name, an email, a business, and a message. Then it writes to Berry.

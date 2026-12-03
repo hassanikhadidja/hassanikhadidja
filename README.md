@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="readme-pics/logo.png" alt="Berry Studio wordmark" width="280">
+  <img src="logo.png" alt="Berry Studio wordmark" width="280">
 </p>
 
 <p align="center">
-  <img src="readme-pics/mascot.png" alt="Berry, a pixel strawberry in glasses, holding a code mark" width="220">
+  <img src="mascot.png" alt="Berry, a pixel strawberry in glasses, holding a code mark" width="220">
 </p>
 
 <h1 align="center">Websites with a bit of flavor.</h1>
@@ -26,29 +26,29 @@
 Four plates, straight from the project cards. The files in `readme-pics` are copies of the sources in `public/berry`, plus the logo.
 
 <p align="center">
-  <img src="readme-pics/badee-devices.jpg" alt="Badee Beauty on a phone and a tablet" width="48%">
-  <img src="readme-pics/badee-desktop.jpg" alt="Badee Beauty desktop storefront" width="48%">
+  <img src="badee-devices.jpg" alt="Badee Beauty on a phone and a tablet" width="48%">
+  <img src="badee-desktop.jpg" alt="Badee Beauty desktop storefront" width="48%">
 </p>
 
 <p align="center"><strong>Badee Beauty</strong> · a live beauty store, catalog to cart</p>
 
 <p align="center">
-  <img src="readme-pics/wellnest-devices.jpg" alt="WELLNEST on a phone and a tablet" width="48%">
-  <img src="readme-pics/wellnest-desktop.jpg" alt="WELLNEST desktop homepage" width="48%">
+  <img src="wellnest-devices.jpg" alt="WELLNEST on a phone and a tablet" width="48%">
+  <img src="wellnest-desktop.jpg" alt="WELLNEST desktop homepage" width="48%">
 </p>
 
 <p align="center"><strong>WELLNEST</strong> · family nutrition, questionnaire included</p>
 
 <p align="center">
-  <img src="readme-pics/portfolio-devices.jpg" alt="Portfolio on a phone and a tablet, with an inquiry form" width="48%">
-  <img src="readme-pics/portfolio-desktop.jpg" alt="Portfolio homepage on a desktop" width="48%">
+  <img src="portfolio-devices.jpg" alt="Portfolio on a phone and a tablet, with an inquiry form" width="48%">
+  <img src="portfolio-desktop.jpg" alt="Portfolio homepage on a desktop" width="48%">
 </p>
 
 <p align="center"><strong>Portfolio</strong> · English and French, with a project inquiry form</p>
 
 <p align="center">
-  <img src="readme-pics/invitations.jpg" alt="All-occasion invitations on two phones" width="48%">
-  <img src="readme-pics/invitations-rsvp.jpg" alt="Invitation guest list in Sheets and an admin dashboard" width="48%">
+  <img src="invitations.jpg" alt="All-occasion invitations on two phones" width="48%">
+  <img src="invitations-rsvp.jpg" alt="Invitation guest list in Sheets and an admin dashboard" width="48%">
 </p>
 
 <p align="center"><strong>All-Occasion Invitations</strong> · the clip loops, then the guest list</p>

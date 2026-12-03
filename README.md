@@ -23,7 +23,7 @@
 
 ## The counter
 
-Four plates, straight from the project cards. The files in `readme-pics` are copies of the sources in `public/berry`, plus the logo.
+Four plates, straight from the project cards. The files in `hassanikhadidja` are copies of the sources in `berrystudio/public/berry`, plus the logo.
 
 <p align="center">
   <img src="badee-devices.jpg" alt="Badee Beauty on a phone and a tablet" width="48%">
